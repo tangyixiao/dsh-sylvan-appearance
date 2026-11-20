@@ -1,0 +1,21 @@
+name: Check package
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - run: npm run build
+      - run: git diff --exit-code -- client.js
+      - run: node --check index.js && node --check client.js
+      - run: npm pack --dry-run
