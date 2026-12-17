@@ -12,7 +12,7 @@ dsh plugin --profile web add dsh-sylvan-appearance
 
 也可下载 [GitHub Release](https://github.com/tangyixiao/dsh-sylvan-appearance/releases) 的 `.tgz`，用绝对路径替换安装命令中的包名。安装后打开「设置 → 外观」。Web 和 Desktop 各自使用所在 DSH profile 的主题设置。通过「导出当前主题」获取 `.dsh-theme.json`，可以在另一个 profile 里导入、预览并保存。导入会创建一个新主题。首次切换时，插件记住所用的原主题，可在同一页恢复。
 
-已验证 DeepSeek Harness Web `0.2.2-rc.3`、Desktop `0.2.2-rc.5` 与 `0.3.0-rc.2`。两端使用同一安装包。
+已验证 DeepSeek Harness Web `0.2.2-rc.3`、Desktop `0.2.2-rc.5`、`0.3.0-rc.2` 与 `0.3.0-rc.3`。两端使用同一安装包。
 
 松雨的界面沿用近黑底和松绿调色板，代码颜色映射自 [VS Code 现代深色](https://github.com/microsoft/vscode/blob/main/extensions/theme-defaults/themes/dark_modern.json) 的高亮规则。DSH 的同一类高亮令牌共用一个颜色。字体使用本机字体列表，缺少首选字体时按列表顺序回退。
 
