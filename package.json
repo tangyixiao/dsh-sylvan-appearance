@@ -1,19 +1,37 @@
 {
   "name": "dsh-sylvan-appearance",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "DeepSeek Harness 外观设置、主题编辑和主题扩展接口",
   "license": "MIT",
-  "repository": { "type": "git", "url": "git+https://github.com/tangyixiao/dsh-sylvan-appearance.git" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tangyixiao/dsh-sylvan-appearance.git"
+  },
   "homepage": "https://github.com/tangyixiao/dsh-sylvan-appearance",
-  "bugs": { "url": "https://github.com/tangyixiao/dsh-sylvan-appearance/issues" },
-  "keywords": ["dsh-plugin", "deepseek-harness-plugin", "deepseek-harness", "theme", "appearance"],
+  "bugs": {
+    "url": "https://github.com/tangyixiao/dsh-sylvan-appearance/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness-plugin",
+    "deepseek-harness",
+    "theme",
+    "appearance"
+  ],
   "type": "module",
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
     "./package.json": "./package.json"
   },
-  "files": ["index.js", "client.js", "src", "build.mjs", "cordis.patch.yml", "icon.png"],
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "build.mjs",
+    "cordis.patch.yml",
+    "icon.png"
+  ],
   "scripts": {
     "build": "node build.mjs",
     "prepack": "npm run build"
@@ -22,11 +40,13 @@
     "@deepseek-ai/schemastery": "^3.19.0"
   },
   "engines": {
-    "dsh": ">=0.2.2-rc.3 <0.3.0-0 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4 || 0.3.0-rc.5"
+    "dsh": ">=0.2.2-rc.3 <0.3.0-0 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4 || 0.3.0-rc.5 || 0.4.0-rc.1"
   },
   "dsh": {
     "manifestVersion": 1,
-    "bundle": { "patch": "./cordis.patch.yml" },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
     "client": {
       "platform": "web",
       "immediately": true,
